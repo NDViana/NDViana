@@ -1,7 +1,7 @@
 # 💫 About Me:
 - 🔧 Currently working on a **Trip Expense** project  
 - 🌱 Learning **Spring Boot**  
-- 🤝 Looking to collaborate on **open-source projects**  
+- 🤝 Looking for new problems to solve 
 - 🏋️ Fun fact: I love **weightlifting**
 
 
