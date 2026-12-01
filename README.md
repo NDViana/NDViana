@@ -1,5 +1,5 @@
 # About Me:
-- Currently working on a **Trip Expense** project  
+- Currently working on a **Workout App** project  
 - Learning **Spring Boot**  
 - Looking for new problems to solve 
 - Fun fact: I love **weightlifting**
